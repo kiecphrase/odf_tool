@@ -1,0 +1,56 @@
+@ECHO OFF
+SETLOCAL
+
+ECHO.
+ECHO ************************************
+ECHO *       oopsie doopsie fixer       *
+ECHO ************************************
+ECHO.
+ECHO Version 20250920
+ECHO.
+ECHO.
+ECHO.
+ECHO remember to run this program as an "Administrator" so it can do what it needs to do!
+ECHO ensure you are running as Administrator or close window and relaunch as Admin 
+ECHO. 
+ECHO You can stop this process at any time by closing the window OR pressing the "Ctrl" and "C" keys.
+ECHO.
+ECHO.
+
+pause
+
+ECHO ***************************************
+ECHO *   Let's Fix the oopsie doopsies!    *
+ECHO ***************************************
+ECHO.
+
+"C:\program files\windows defender\mpcmdrun.exe" -scan -scantype 2
+
+chkdsk /f
+
+sfc /scannow
+DISM.exe /Online /Cleanup-image /Scanhealth
+DISM.exe /Online /Cleanup-image /Restorehealth
+DISM.exe /online /cleanup-image /startcomponentcleanup
+
+ipconfig /release
+ipconfig /release6
+
+ipconfig /renew
+ipconfig /renew6
+
+ipconfig /flushdns
+ipconfig /registerdns
+
+
+ECHO. 
+ECHO. 
+ECHO Your oopsie-doopsies should be no more!
+ECHO :)
+ECHO.
+ECHO this program will now be deleted and your computer will restart in 15 minutes!
+ECHO.
+ECHO goodbye for now!
+pause >nul
+shutdown /r /t 900
+DEL "%~f0"
