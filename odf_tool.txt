@@ -6,7 +6,7 @@ ECHO ************************************
 ECHO *       oopsie doopsie fixer       *
 ECHO ************************************
 ECHO.
-ECHO Version 20250920
+ECHO Version 20260416
 ECHO.
 ECHO.
 ECHO.
@@ -33,6 +33,8 @@ DISM.exe /Online /Cleanup-image /Scanhealth
 DISM.exe /Online /Cleanup-image /Restorehealth
 DISM.exe /online /cleanup-image /startcomponentcleanup
 
+gpupdate /force
+
 ipconfig /release
 ipconfig /release6
 
@@ -46,7 +48,6 @@ ipconfig /registerdns
 ECHO. 
 ECHO. 
 ECHO Your oopsie-doopsies should be no more!
-ECHO :)
 ECHO.
 ECHO this program will now be deleted and your computer will restart in 15 minutes!
 ECHO.
