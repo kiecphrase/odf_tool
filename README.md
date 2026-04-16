@@ -6,6 +6,7 @@ oopsie doopsie fixer
 - attempts to repair the OS
 - flushes and registers DNS
 - renews IPv4 and IPv6
+- forces any and all policy updates
 
 ## Tested on
 - Windows 10 21H1
