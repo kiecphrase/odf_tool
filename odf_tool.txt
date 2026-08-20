@@ -6,7 +6,7 @@ ECHO ************************************
 ECHO *       oopsie doopsie fixer       *
 ECHO ************************************
 ECHO.
-ECHO Version 20260416
+ECHO Version 20260820
 ECHO.
 ECHO.
 ECHO.
@@ -15,6 +15,15 @@ ECHO ensure you are running as Administrator or close window and relaunch as Adm
 ECHO. 
 ECHO You can stop this process at any time by closing the window OR pressing the "Ctrl" and "C" keys.
 ECHO.
+ECHO.
+ECHO this program attempts to solve the following:
+ECHO.
+ECHO win10/11 OS issues
+ECHO ip issues (v4 & v6)
+ECHO DNS issues
+ECHO malware that causes issues
+ECHO storage issues
+ECHO group policy issues
 ECHO.
 
 pause
